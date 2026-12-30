@@ -21,8 +21,8 @@ Bytespider           train    not named (wildcard)     allowed (partially restri
 PerplexityBot        search   not named (wildcard)     allowed (partially restricted)
 Perplexity-User      user     not named (wildcard)     allowed (partially restricted)
 Meta-ExternalAgent   train    not named (wildcard)     allowed (partially restricted)
-Meta-ExternalFetcher other    not named (wildcard)     allowed (partially restricted)
-Amazonbot            other    not named (wildcard)     allowed (partially restricted)
+Meta-ExternalFetcher user     not named (wildcard)     allowed (partially restricted)
+Amazonbot            train    not named (wildcard)     allowed (partially restricted)
 Applebot             search   not named (wildcard)     allowed (partially restricted)
 Applebot-Extended    train    not named (wildcard)     allowed (partially restricted)
 Diffbot              other    not named (wildcard)     allowed (partially restricted)
@@ -54,8 +54,8 @@ Bytespider           train    no rules in file         allowed (no rules)
 PerplexityBot        search   no rules in file         allowed (no rules)
 Perplexity-User      user     no rules in file         allowed (no rules)
 Meta-ExternalAgent   train    no rules in file         allowed (no rules)
-Meta-ExternalFetcher other    no rules in file         allowed (no rules)
-Amazonbot            other    no rules in file         allowed (no rules)
+Meta-ExternalFetcher user     no rules in file         allowed (no rules)
+Amazonbot            train    no rules in file         allowed (no rules)
 Applebot             search   no rules in file         allowed (no rules)
 Applebot-Extended    train    no rules in file         allowed (no rules)
 Diffbot              other    no rules in file         allowed (no rules)
@@ -87,8 +87,8 @@ Bytespider           train    not named (wildcard)     allowed
 PerplexityBot        search   not named (wildcard)     allowed
 Perplexity-User      user     not named (wildcard)     allowed
 Meta-ExternalAgent   train    not named (wildcard)     allowed
-Meta-ExternalFetcher other    not named (wildcard)     allowed
-Amazonbot            other    not named (wildcard)     allowed
+Meta-ExternalFetcher user     not named (wildcard)     allowed
+Amazonbot            train    not named (wildcard)     allowed
 Applebot             search   not named (wildcard)     allowed
 Applebot-Extended    train    not named (wildcard)     allowed
 Diffbot              other    not named (wildcard)     allowed

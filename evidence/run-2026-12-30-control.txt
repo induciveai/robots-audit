@@ -1,0 +1,46 @@
+========================================================================
+robots.txt + llms.txt audit: chatgpt.com
+========================================================================
+
+robots.txt groups found:
+  ccbot          disallow /
+  img2dataset    disallow /
+  google-extended disallow /
+  adsbot-google  (no rules)
+  adsbot-google-mobile disallow /s/; disallow /g/
+  anthropic-ai   disallow /
+  claude-web     disallow /
+  omgilibot      disallow /
+  omgili         disallow /
+  facebookbot    disallow /
+  bytespider     disallow /
+  magpie-crawler disallow /
+  perplexitybot  disallow /
+  perplexity‑user disallow /
+  *              allow /unauth-mweb/assets/; allow /$; allow /?*; allow /api/share/og/; allow /g/; allow /s/; allow /gg/v/; allow /m/; allow /share/; allow /maps$; allow /maps/; allow /*/maps$; allow /*/maps/; allow /canvas/shared/; allow /*/images; allow /images; allow /*/library; allow /library; allow /favicon.ico; allow /assets/favicon; allow /cdn/assets/favicon; allow /cdn/assets/; allow /auth/; allow /gpts$; allow /codex; allow /*/codex; allow /search$; allow /backend-anon/; allow /public-api/; allow /sitemap.xml; allow /images-sitemap.xml; allow /marketing-sitemap.xml; allow /writing-tools-sitemap.xml; allow /100chats; allow /api/public_content/; allow /backend-api/public_content/; allow /?ref=dotcom; allow /overview; allow /*/overview; allow /features; allow /*/features; allow /redeem$; allow /redeem/; allow /redeem?; allow /health$; allow /health/$; allow /*/health$; allow /*/health/$; allow /voice$; allow /voice/$; allow /*/voice$; allow /*/voice/$; allow /apps; allow /*/apps; allow /finances; allow /*/finances; allow /shopping; allow /*/shopping; allow /use-cases; allow /*/use-cases; allow /learn; allow /*/learn; allow /business; allow /*/business; allow /business-hub; allow /business-hub/; allow /*/business-hub; allow /pricing; allow /*/pricing; allow /download; allow /*/download; allow /students; allow /students/2026; allow /*/college-students; allow /college-students; allow /contact-sales; allow /*/contact-sales; allow /100chats-project; allow /*/100chats-project; allow /merchants; allow /*/merchants; allow /parent-resources; allow /*/parent-resources; allow /plans; allow /*/plans; allow /plugins; allow /translate; allow /*/translate; allow /writing; allow /*/writing; allow /ask/; allow /*/ask; allow /futures; allow /*/futures; allow /football; allow /*/football; allow /remote; allow /*/remote; allow /work; allow /*/work; allow /get-dot$; allow /get-dot/$; allow /get-dot?; allow /get-dot/?; allow /*/get-dot$; allow /*/get-dot/$; allow /*/get-dot?; allow /*/get-dot/?; allow /dots; allow /*/dots; allow /sites; allow /*/sites; allow /space; allow /*/space; allow /import-to-chatgpt; allow /*/import-to-chatgpt; allow /am/$; allow /ar/$; allow /bg-BG/$; allow /bn-BD/$; allow /bs-BA/$; allow /ca-ES/$; allow /cs-CZ/$; allow /da-DK/$; allow /de-DE/$; allow /el-GR/$; allow /es-ES/$; allow /es-419/$; allow /et-EE/$; allow /fa-IR/$; allow /fi-FI/$; allow /fr-FR/$; allow /fr-CA/$; allow /gu-IN/$; allow /he-IL/$; allow /hi-IN/$; allow /hr-HR/$; allow /hu-HU/$; allow /hy-AM/$; allow /id-ID/$; allow /is-IS/$; allow /it-IT/$; allow /ja-JP/$; allow /ka-GE/$; allow /kk/$; allow /kn-IN/$; allow /ko-KR/$; allow /lt/$; allow /lv-LV/$; allow /mk-MK/$; allow /ml/$; allow /mn/$; allow /mr-IN/$; allow /ms-MY/$; allow /my-MM/$; allow /nb-NO/$; allow /nl-NL/$; allow /pa/$; allow /pl-PL/$; allow /pt-BR/$; allow /pt-PT/$; allow /ro-RO/$; allow /ru-RU/$; allow /sk-SK/$; allow /sl-SI/$; allow /so-SO/$; allow /sq-AL/$; allow /sr-RS/$; allow /sv-SE/$; allow /sw-TZ/$; allow /ta-IN/$; allow /te-IN/$; allow /th-TH/$; allow /tl/$; allow /tr-TR/$; allow /uk-UA/$; allow /ur/$; allow /vi-VN/$; allow /zh-CN/$; allow /zh-TW/$; allow /zh-HK/$; disallow /; disallow /auth/logout; disallow /auth/login?*; disallow /backend-anon/sentinel/*; disallow /backend-anon/conversation$; disallow /account-link/*
+
+crawler              kind     named                    verdict
+-------------------- -------- ------------------------ ----------------------------
+GPTBot               train    not named (wildcard)     disallowed
+OAI-SearchBot        search   not named (wildcard)     disallowed
+ChatGPT-User         user     not named (wildcard)     disallowed
+ClaudeBot            train    not named (wildcard)     disallowed
+Claude-SearchBot     search   not named (wildcard)     disallowed
+Claude-User          user     not named (wildcard)     disallowed
+Google-Extended      train    named as "google-extended" disallowed
+Googlebot            search   not named (wildcard)     disallowed
+Bingbot              search   not named (wildcard)     disallowed
+CCBot                other    named as "ccbot"         disallowed
+Bytespider           train    named as "bytespider"    disallowed
+PerplexityBot        search   named as "perplexitybot" disallowed
+Perplexity-User      user     named as "perplexity‑user" disallowed
+Meta-ExternalAgent   train    not named (wildcard)     disallowed
+Meta-ExternalFetcher user     not named (wildcard)     disallowed
+Amazonbot            train    not named (wildcard)     disallowed
+Applebot             search   not named (wildcard)     disallowed
+Applebot-Extended    train    not named (wildcard)     disallowed
+Diffbot              other    not named (wildcard)     disallowed
+
+llms.txt:
+  /llms.txt                absent (HTTP 404)
+  /.well-known/llms.txt    absent (HTTP 404)
