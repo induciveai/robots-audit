@@ -61,8 +61,8 @@ mistyped domain never reads as "allows everything".
 | PerplexityBot | Perplexity | answer-engine indexing | search |
 | Perplexity-User | Perplexity | user-initiated | user |
 | Meta-ExternalAgent | Meta | Meta AI training | train |
-| Meta-ExternalFetcher | Meta | link preview | other |
-| Amazonbot | Amazon | Alexa downstream | other |
+| Meta-ExternalFetcher | Meta | user-initiated fetch for Meta AI | user |
+| Amazonbot | Amazon | improves Amazon services; may train AI models | train |
 | Applebot | Apple | Siri/Search indexing | search |
 | Applebot-Extended | Apple | Apple Intelligence training | train |
 | Diffbot | Diffbot | knowledge graph | other |
