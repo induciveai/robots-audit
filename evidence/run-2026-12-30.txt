@@ -1,0 +1,98 @@
+========================================================================
+robots.txt + llms.txt audit: hackiteasy.com
+========================================================================
+
+robots.txt groups found:
+  *              disallow /wp-admin/; allow /wp-admin/admin-ajax.php
+
+crawler              kind     named                    verdict
+-------------------- -------- ------------------------ ----------------------------
+GPTBot               train    not named (wildcard)     allowed (partially restricted)
+OAI-SearchBot        search   not named (wildcard)     allowed (partially restricted)
+ChatGPT-User         user     not named (wildcard)     allowed (partially restricted)
+ClaudeBot            train    not named (wildcard)     allowed (partially restricted)
+Claude-SearchBot     search   not named (wildcard)     allowed (partially restricted)
+Claude-User          user     not named (wildcard)     allowed (partially restricted)
+Google-Extended      train    not named (wildcard)     allowed (partially restricted)
+Googlebot            search   not named (wildcard)     allowed (partially restricted)
+Bingbot              search   not named (wildcard)     allowed (partially restricted)
+CCBot                other    not named (wildcard)     allowed (partially restricted)
+Bytespider           train    not named (wildcard)     allowed (partially restricted)
+PerplexityBot        search   not named (wildcard)     allowed (partially restricted)
+Perplexity-User      user     not named (wildcard)     allowed (partially restricted)
+Meta-ExternalAgent   train    not named (wildcard)     allowed (partially restricted)
+Meta-ExternalFetcher other    not named (wildcard)     allowed (partially restricted)
+Amazonbot            other    not named (wildcard)     allowed (partially restricted)
+Applebot             search   not named (wildcard)     allowed (partially restricted)
+Applebot-Extended    train    not named (wildcard)     allowed (partially restricted)
+Diffbot              other    not named (wildcard)     allowed (partially restricted)
+
+llms.txt:
+  /llms.txt                absent (HTTP 404)
+  /.well-known/llms.txt    absent (HTTP 404)
+
+========================================================================
+robots.txt + llms.txt audit: dailyjag.com
+========================================================================
+
+robots.txt groups found:
+  (none - empty or no user-agent lines)
+
+crawler              kind     named                    verdict
+-------------------- -------- ------------------------ ----------------------------
+GPTBot               train    no rules in file         allowed (no rules)
+OAI-SearchBot        search   no rules in file         allowed (no rules)
+ChatGPT-User         user     no rules in file         allowed (no rules)
+ClaudeBot            train    no rules in file         allowed (no rules)
+Claude-SearchBot     search   no rules in file         allowed (no rules)
+Claude-User          user     no rules in file         allowed (no rules)
+Google-Extended      train    no rules in file         allowed (no rules)
+Googlebot            search   no rules in file         allowed (no rules)
+Bingbot              search   no rules in file         allowed (no rules)
+CCBot                other    no rules in file         allowed (no rules)
+Bytespider           train    no rules in file         allowed (no rules)
+PerplexityBot        search   no rules in file         allowed (no rules)
+Perplexity-User      user     no rules in file         allowed (no rules)
+Meta-ExternalAgent   train    no rules in file         allowed (no rules)
+Meta-ExternalFetcher other    no rules in file         allowed (no rules)
+Amazonbot            other    no rules in file         allowed (no rules)
+Applebot             search   no rules in file         allowed (no rules)
+Applebot-Extended    train    no rules in file         allowed (no rules)
+Diffbot              other    no rules in file         allowed (no rules)
+
+llms.txt:
+  /llms.txt                absent (HTTP 404)
+  /.well-known/llms.txt    absent (HTTP 404)
+
+========================================================================
+robots.txt + llms.txt audit: inducive.ai
+========================================================================
+
+robots.txt groups found:
+  *              allow /
+
+crawler              kind     named                    verdict
+-------------------- -------- ------------------------ ----------------------------
+GPTBot               train    not named (wildcard)     allowed
+OAI-SearchBot        search   not named (wildcard)     allowed
+ChatGPT-User         user     not named (wildcard)     allowed
+ClaudeBot            train    not named (wildcard)     allowed
+Claude-SearchBot     search   not named (wildcard)     allowed
+Claude-User          user     not named (wildcard)     allowed
+Google-Extended      train    not named (wildcard)     allowed
+Googlebot            search   not named (wildcard)     allowed
+Bingbot              search   not named (wildcard)     allowed
+CCBot                other    not named (wildcard)     allowed
+Bytespider           train    not named (wildcard)     allowed
+PerplexityBot        search   not named (wildcard)     allowed
+Perplexity-User      user     not named (wildcard)     allowed
+Meta-ExternalAgent   train    not named (wildcard)     allowed
+Meta-ExternalFetcher other    not named (wildcard)     allowed
+Amazonbot            other    not named (wildcard)     allowed
+Applebot             search   not named (wildcard)     allowed
+Applebot-Extended    train    not named (wildcard)     allowed
+Diffbot              other    not named (wildcard)     allowed
+
+llms.txt:
+  /llms.txt                present (2554 bytes)
+  /.well-known/llms.txt    absent (HTTP 404)
